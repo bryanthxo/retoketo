@@ -1,0 +1,35 @@
+/* Configuraciones Especiales e Interacciones Visuales */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.vibrant-glow {
+    box-shadow: 0 4px 20px -2px rgba(72, 199, 142, 0.5);
+}
+
+.clinical-shadow {
+    box-shadow: 0 10px 30px -10px rgba(12, 31, 21, 0.08);
+}
+
+.scalloped-seal {
+    clip-path: polygon(100% 50%, 95% 65%, 85% 75%, 75% 85%, 65% 95%, 50% 100%, 35% 95%, 25% 85%, 15% 75%, 5% 65%, 0% 50%, 5% 35%, 15% 25%, 25% 15%, 35% 5%, 50% 0%, 65% 5%, 75% 15%, 85% 25%, 95% 35%);
+}
+
+body {
+    min-height: max(884px, 100dvh);
+}
+
+/* Clases de utilidad para el Scroll Reveal (inyectadas dinámicamente por JS) */
+.reveal-init {
+    transition: all 0.7s ease-out;
+    opacity: 0;
+    transform: translateY(2rem);
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
